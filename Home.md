@@ -1,7 +1,7 @@
 **Welcome to the Exchange_CSV wiki!**
 
 **Usecase:**
-You can send data from one to the next machine with file exchange.
+You can send data from one to another machine with file exchange by using csv-format.
 
 Convert an input-file.csv to an output-file.csv from script / Eclipse-Java
 ... is a Java-tool for the transformation of CSV-files.
