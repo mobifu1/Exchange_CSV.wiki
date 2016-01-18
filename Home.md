@@ -11,6 +11,6 @@ The Button Create-Handler-File creates a default script-file.
 
 **Workflow:**
 1. Press Read-File to read the input-file.csv
-2. Press Load-Handler to running the script. (handler.txt)
-3. Press Write-File to create the new output-file.
-4. Take a look to the inside-terminal for results.
+1. Press Load-Handler to running the script. (handler.txt)
+1. Press Write-File to create the new output-file.
+1. Take a look to the inside-terminal for results.
