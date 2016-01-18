@@ -1,5 +1,8 @@
 **Welcome to the Exchange_CSV wiki!**
 
+**Usecase:**
+You can send data from one to the next machine with file exchange.
+
 Convert an input-file.csv to an output-file.csv from script / Eclipse-Java
 ... is a Java-tool for the transformation of CSV-files.
 Limits: CSV-lines maximum=10000, CSV-rows maximum=100
